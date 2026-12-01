@@ -56,6 +56,7 @@
       { path: `${BOOKS}ai-engineering/`, icon: "book", title: "AI Engineering" },
       { path: `${BOOKS}graphrag/`, icon: "book", title: "Essential GraphRAG" },
       { path: `${BOOKS}mastering-go/`, icon: "book", title: "Mastering Go" },
+      { path: `${BOOKS}evals-for-ai-engineers/`, icon: "book", title: "Evals for AI Engineers" },
       { path: "books/#library", icon: "pdf", title: "PDF library" }
     ] },
     { id: "slides", path: "slides/", icon: "slides", title: "Slides", kids: [
